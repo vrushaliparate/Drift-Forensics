@@ -1,0 +1,32 @@
+# Python internals
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Project Results and Artifacts
+results/
+trials/
+drift_analysis_report.pdf
+*.png
+*.html
+
+# Binary Models (if large)
+models/
+
+# IDE settings
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+
+# User scratchpads (optional, but keeping requirements.txt)
+context.txt
+enhancement.txt
